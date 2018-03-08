@@ -1,12 +1,15 @@
 |Command|Argument|Done?|Full Name|Function|Example|Returns|
-|---|---|---|---|---|---|---|
-|MxF|0-99|Yes|Motor x Forward|Go Forward 0-99 on the throttle input|M5F02\n|	
-|MxR|0-99|Yes|Motor x Reverse|Go Reserve 0-99 on the throttle input|M3R45\n	
-|STP|N/A|No return yet|Stop All|Stop all the motors regardless of anything|STP\n|ACK\r\n|
-|SMx|N/A|No return yet|Stop x|Stop motor x|SM2\n|ACK\r\n|
-|RVx|N/A|Yes|Revolutions on motor x|Revolutions per second on motor x measured by the system|RV2\n|##\r\n|
-| RVA | N/A | Yes | Revolution per second on all motors  | Revoultions per second on all motors given sequentially (same as: RV1, RV2, RV3)  | RVA\n | (##)(##)(##)\r\n |
-|PWx| 0-99  | No | Pulse Width Modulate x | Set drive PWM dutycycle (Recommended to use MxF or MxR)|PW305\n|   |
-|CLx|N\A|No| Calibrate motor x |Calibrates motor driver x |CL3\n|GOOD\r\n              |
-|RID|N\A|Yes| Return ID | Returns the systems ID identifying what it is |RID\n|Motor Controller\r\n  |
-|TMP|N/A| Yes| Return Temperature| Returns the reading from the temperature sensor  |   | ##|
+|---|---|---|---|---|---|---|	
+|RID|N/A| No| Return ID | Returns the systems ID identifying what it is |RID\n|Power Board 1.0\r\n  |
+|CRx|1, 2, M, or S| No| Returns Current for Specified Branch | Returns the current from either battery**1**, battery**2**, **M**otors, or the **S**ystem |CR1\n|##\r\n  |
+|VTx|1, or 2| No| Returns Specified Battery Voltage | Returns the voltage from either battery**1**, or battery**2**|VT2\n|##\r\n  |
+|BPBx|0 or 1| No| Bridge Parallel Batteries| Connects (1) or disconnects (0) the batteries in parallel. Returns ACK for success, and BAD for failure. |BPB1\n| ACK\r\n|
+|PEX|N/A| No| Return External Pressure| Returns the reading from the external/water pressure sensor  |PEX\n| ##\r\n|
+|TMP|N/A| No| Return Temperature| Returns the reading from the temperature sensor  |TMP\n| ##\r\n|
+|HUM|N/A| No| Return Humidity| Returns the reading from the humidity sensor  |HUM\n| ##\r\n|
+|WTR|N/A| No| Return Water Sensor| Returns the reading from water sensor  |WTR\n| ##\r\n|
+|PIN|N/A| No| Return Internal Pressure| Returns the reading from the internal/main housing pressure sensor  |PIN\n| ##\r\n|
+|PEX|N/A| No| Return External Pressure| Returns the reading from the external/water pressure sensor  |PEX\n| ##\r\n|
+
+
+Note that "#" denotes a single byte
