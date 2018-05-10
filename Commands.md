@@ -9,8 +9,17 @@
 |TMP|N/A| No| Return Temperature| Returns the reading from the temperature sensor  |TMP\n| ##\r\n|
 |HUM|N/A| No| Return Humidity| Returns the reading from the humidity sensor  |HUM\n| ##\r\n|
 |WTR|N/A| No| Return Water Sensor| Returns the reading from water sensor  |WTR\n| ##\r\n|
+|WTH|N/A| No| Return Water Sensor| Returns the reading from water sensor in ascii  |WTH\n| aaaaa\r\n|
 |PIN|N/A| No| Return Internal Pressure| Returns the reading from the internal/main housing pressure sensor  |PIN\n| ##\r\n|
 |PEX|N/A| No| Return External Pressure| Returns the reading from the external/water pressure sensor  |PEX\n| ##\r\n|
 
 
-Note that "#" denotes a single byte
+'x' = Motor number (1 - 8)
+
+'y' = Argument (one byte)
+
+'d' = Direction (F or R)
+
+'#' = One byte
+
+'a' = byte returned in ascii format
