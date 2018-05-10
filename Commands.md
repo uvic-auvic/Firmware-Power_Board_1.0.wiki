@@ -8,8 +8,8 @@
 |PxEx|First: M, S, 5, 9, or T. Second: 0 or 1| No| Power Motor/System Enable/Disable| Turns ON (1) or OFF (0) power to motors (M), system (S), 5V (5), 9V (9), or 12V (T). Returns ACK for success, or BAD for failure. |PME0\n| ACK\r\n|
 |TMP|N/A| No| Return Temperature| Returns the reading from the temperature sensor  |TMP\n| ##\r\n|
 |HUM|N/A| No| Return Humidity| Returns the reading from the humidity sensor  |HUM\n| ##\r\n|
-|WTR|N/A| No| Return Water Sensor| Returns the reading from water sensor  |WTR\n| ##\r\n|
-|WTH|N/A| No| Return Water Sensor| Returns the reading from water sensor in ascii  |WTH\n| aaaaa\r\n|
+|WTR|N/A| Returns non correct value | Return Water Sensor| Returns the reading from water sensor  |WTR\n| ##\r\n|
+|WTH|N/A| Returns non correct value | Return Water Sensor| Returns the reading from water sensor in ascii  |WTH\n| aaaaa\r\n|
 |PIN|N/A| No| Return Internal Pressure| Returns the reading from the internal/main housing pressure sensor  |PIN\n| ##\r\n|
 |PEX|N/A| No| Return External Pressure| Returns the reading from the external/water pressure sensor  |PEX\n| ##\r\n|
 
