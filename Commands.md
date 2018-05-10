@@ -9,10 +9,11 @@
 |TMP|N/A| No| Return Temperature| Returns the reading from the temperature sensor  |TMP\n| ##\r\n|
 |HUM|N/A| No| Return Humidity| Returns the reading from the humidity sensor  |HUM\n| ##\r\n|
 |WTR|N/A| Returns non correct value | Return Water Sensor| Returns the reading from water sensor  |WTR\n| ##\r\n|
-|WTH|N/A| Returns non correct value | Return Water Sensor| Returns the reading from water sensor in ascii  |WTH\n| aaaaa\r\n|
+|WTH|N/A| Returns non correct value | Return Water Sensor in Human Readable Form| Returns the reading from water sensor in ascii  |WTH\n| aaaaa\r\n|
 |PIN|N/A| No| Return Internal Pressure| Returns the reading from the internal/main housing pressure sensor  |PIN\n| ##\r\n|
 |PEX|N/A| No| Return External Pressure| Returns the reading from the external/water pressure sensor  |PEX\n| ##\r\n|
 
+*All bytes are LSB*
 
 'x' = Motor number (1 - 8)
 
