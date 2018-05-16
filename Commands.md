@@ -2,6 +2,7 @@
 |---|---|---|---|---|---|---|	
 |RID|N/A| No| Return ID | Returns the systems ID identifying what it is |RID\n|Power Board 1.0\r\n  |Power_Board\r\n    |
 |CRx|1, 2, M, or S| No| Returns Current for Specified Branch (mA). | Returns the current from either battery**1**, battery**2**, **M**otors, or the **S**ystem |CR1\n|##\r\n  |
+|CRA|N/A| No| Returns Current for all branches and battries (mA)| Returns the current from Battery 1, Battery 2, Motors, and System. Output syntax follows this order. 2 bytes per current| CRA\n| ########\r\n|
 |VTx|1, or 2| No| Returns Specified Battery Voltage (mV). | Returns the voltage from either battery**1**, or battery**2**|VT2\n|##\r\n  |
 |BPx|0 or 1| No| Bridge Parallel Batteries| Connects (1) or disconnects (0) the batteries in parallel. Returns ACK for success, and BAD for failure. |BP1\n| ACK\r\n|
 |RBxyyy|x - M, S, or A. y - wait time in seconds| No| Reboot Subsystem| Power Cycles the specified subsystem (**M**otors, **S**ystem, or **A**ll). Waits for the specified timeout before turning back on. |RBM060\n (Waits one minute)| ACK\r\n|
