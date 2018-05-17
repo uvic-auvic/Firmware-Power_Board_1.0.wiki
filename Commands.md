@@ -8,7 +8,7 @@
 |BPx|0 or 1| No| Bridge Parallel Batteries| Connects (1) or disconnects (0) the batteries in parallel. Returns ACK for success, and BAD for failure. |BP1\n| ACK\r\n|N/A|
 |RBxyyy|x - M, S, or A. y - wait time in seconds| No| Reboot Subsystem| Power Cycles the specified subsystem (**M**otors, **S**ystem, or **A**ll). Waits for the specified timeout before turning back on. |RBM060\n (Waits one minute)| ACK\r\n|N/A|
 |PxEx|First: M, S, 5, 9, or T. Second: 0 or 1| No| Power Motor/System Enable/Disable| Turns ON (1) or OFF (0) power to motors (M), system (S), 5V (5), 9V (9), or 12V (T). Returns ACK for success, or BAD for failure. |PME0\n| ACK\r\n|N/A|
-|TMP|N/A| No| Return Temperature| Returns the reading from the temperature sensor  |TMP\n| ##\r\n|TBD. Likely will return values in degrees celsius|
+|TMP|N/A| No| Return Temperature| Returns the reading from the temperature sensor  |TMP\n| ##\r\n|TEMP(°C) = (RETURN_VALUE - 273.15)/10 |
 |HUM|N/A| No| Return Humidity| Returns the reading from the humidity sensor  |HUM\n| ##\r\n|TDB. Likely will return values in %humidity|
 |WTR|N/A| Returns non correct value | Return Water Sensor| Returns the reading from water sensor  |WTR\n| ##\r\n|Returns raw ADC values between 0 to 4095|
 |WTH|N/A| Returns non correct value | Return Water Sensor in Human Readable Form| Returns the reading from water sensor in ascii  |WTH\n| aaaaa\r\n|Returns values from 0 to 4095|
