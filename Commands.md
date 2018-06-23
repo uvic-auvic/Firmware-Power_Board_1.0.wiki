@@ -12,7 +12,7 @@
 |HUM|N/A| Yes| Return Humidity| Returns the reading from the humidity sensor  |HUM\n| ##\r\n| Return value in %humidity|
 |WTR|N/A| Returns non correct value | Return Water Sensor| Returns the reading from water sensor  |WTR\n| ##\r\n|Returns raw ADC values between 0 to 4095|
 |WTH|N/A| Returns non correct value | Return Water Sensor in Human Readable Form| Returns the reading from water sensor in ascii  |WTH\n| aaaaa\r\n|Returns values from 0 to 4095|
-|PIN|N/A| Yes| Return Internal Pressure| Returns the reading from the internal/main housing pressure sensor  |PIN\n| ##\r\n|Pressure in mbar = RETURN_VALUE * 10^(-2)|
+|PIN|N/A| Yes| Return Internal Pressure| Returns the reading from the internal/main housing pressure sensor  |PIN\n| ###\r\n|Pressure in mbar = RETURN_VALUE * 10^(-2)|
 |PEX|N/A| Yes| Return External Pressure (10^-2 psi)| Returns the reading from the external/water pressure sensor in |PEX\n| ##\r\n|Pressure in psi = RETURN_VALUE * 10^(-2)|
 
 *All bytes are LSB*
